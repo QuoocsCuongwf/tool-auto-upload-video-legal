@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — tool-auto-upload-video</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 800px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.85rem; }
+    h2 { margin: 28px 0 10px; font-size: 1.2rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 24px; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #0f172a;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      border: 1px solid var(--border);
+    }
+    nav { margin-bottom: 20px; font-size: 0.92rem; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <nav>
+        <a href="./index.html">&larr; Back to Home</a> &middot;
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+
+      <h1>Privacy Policy</h1>
+      <p class="meta">Application: tool-auto-upload-video (AnnHome AutoVideoSchedulePost) &middot; Effective date: December 30, 2026</p>
+
+      <p>
+        This Privacy Policy explains how <strong>tool-auto-upload-video</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;,
+        or the &ldquo;Service&rdquo;) collects, uses, stores, and protects information when you connect your
+        TikTok account and use the Service.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>When you authorize the Service via TikTok OAuth 2.0, we request only the minimum scopes needed:</p>
+      <ul>
+        <li><code>user.info.basic</code>: your TikTok <code>open_id</code>, display name, and avatar URL, used solely to identify and display the connected account in the dashboard.</li>
+        <li><code>video.upload</code> and <code>video.publish</code>: permission to upload draft videos or directly post videos that you explicitly approve and schedule.</li>
+      </ul>
+      <p>We also process:</p>
+      <ul>
+        <li>OAuth access tokens and refresh tokens issued by TikTok.</li>
+        <li>Video files, titles/captions, privacy levels, interaction preferences, and scheduled publish timestamps that you submit.</li>
+        <li>Basic operational logs (such as upload status and error messages) needed to monitor and retry failed scheduled posts.</li>
+      </ul>
+      <p>We do <strong>not</strong> collect your TikTok password, private messages, followers list, or unrelated profile data.</p>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To authenticate and display your connected TikTok account inside the application.</li>
+        <li>To transfer and publish MP4 videos you explicitly approve to your TikTok account via TikTok&rsquo;s Content Posting API.</li>
+        <li>To refresh OAuth tokens so scheduled posts can execute reliably on your behalf.</li>
+        <li>To diagnose errors and maintain the security and reliability of the Service.</li>
+      </ul>
+
+      <h2>3. Data Security and Token Storage</h2>
+      <p>
+        TikTok OAuth access tokens and refresh tokens are encrypted at rest using <strong>AES-256-GCM</strong>
+        before being stored in the application database. All communication with TikTok APIs uses HTTPS/TLS.
+        Access to stored credentials and scheduled videos is restricted to authorized administrators and
+        background publishing workers.
+      </p>
+
+      <h2>4. Data Sharing and Sale</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, trade, or share your personal information or TikTok data with
+        third parties, advertisers, or data brokers. Data is transmitted only to TikTok as required to
+        perform the OAuth authorization and video publishing actions you request.
+      </p>
+
+      <h2>5. Data Retention and Deletion</h2>
+      <ul>
+        <li>OAuth tokens and account metadata are retained only while your TikTok account remains connected to the Service.</li>
+        <li>When you disconnect your account in the Service or request deletion, your stored tokens and account connection record are removed.</li>
+        <li>You may also revoke the Service&rsquo;s access at any time in TikTok under <em>Settings and privacy &rarr; Security &amp; permissions &rarr; Manage app permissions</em>.</li>
+        <li>To request deletion of any stored data or logs associated with your account, email <a href="mailto:lequoccuong2204@gmail.com">lequoccuong2204@gmail.com</a>.</li>
+      </ul>
+
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        The Service is intended for authorized business users and is not directed to individuals under 13
+        years of age. We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Updates to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Changes will be published on this page with an
+        updated effective date.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        For privacy questions or data deletion requests, please contact:
+        <a href="mailto:lequoccuong2204@gmail.com">lequoccuong2204@gmail.com</a>
+      </p>
+
+      <footer>
+        &copy; 2026 AnnHome &middot; tool-auto-upload-video
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
